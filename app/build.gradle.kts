@@ -8,6 +8,12 @@ android {
     namespace = "fi.iki.ede.fitsviewer"
     compileSdk = 35
 
+    sourceSets {
+        getByName("main") {
+            res.srcDir("../samples/res")
+        }
+    }
+
     defaultConfig {
         applicationId = "fi.iki.ede.fitsviewer"
         minSdk = 28

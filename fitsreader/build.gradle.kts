@@ -26,7 +26,7 @@ android {
     sourceSets {
         getByName("test") {
             resources {
-                srcDirs("src/test/resources")
+                srcDirs("src/test/resources", "../samples/res/raw")
             }
         }
     }
