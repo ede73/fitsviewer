@@ -1,3 +1,5 @@
+import org.jetbrains.compose.desktop.application.dsl.AotMode
+
 plugins {
     alias(libs.plugins.kotlin.multiplatform)
     alias(libs.plugins.compose.multiplatform)
@@ -21,5 +23,8 @@ kotlin {
 compose.desktop {
     application {
         mainClass = "fi.iki.ede.fitsviewer.desktop.MainKt"
+        buildTypes.release.aot {
+            mode = AotMode.AppCdsPrebuild
+        }
     }
 }

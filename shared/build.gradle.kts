@@ -1,12 +1,20 @@
 plugins {
     alias(libs.plugins.kotlin.multiplatform)
-    alias(libs.plugins.android.library)
+    alias(libs.plugins.android.multiplatform.library)
     alias(libs.plugins.compose.multiplatform)
     alias(libs.plugins.compose.compiler)
 }
-
 kotlin {
-    androidTarget()
+    android {
+        namespace = "fi.iki.ede.fits.shared"
+        compileSdk {
+            version = release(37) { minorApiLevel = 1 }
+        }
+        minSdk = 28
+        compilerOptions {
+            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)
+        }
+    }
     jvm("desktop")
 
     sourceSets {
@@ -25,10 +33,4 @@ kotlin {
             }
         }
     }
-}
-
-android {
-    namespace = "fi.iki.ede.fits.shared"
-    compileSdk = 35
-    defaultConfig { minSdk = 28 }
 }
