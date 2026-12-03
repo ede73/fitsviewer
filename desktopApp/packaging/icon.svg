@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b3c"/>
+      <stop offset="1" stop-color="#080d20"/>
+    </linearGradient>
+    <radialGradient id="nebula" cx="48%" cy="45%" r="58%">
+      <stop offset="0" stop-color="#86f7ff"/>
+      <stop offset=".28" stop-color="#39bde8"/>
+      <stop offset=".62" stop-color="#7661ff"/>
+      <stop offset="1" stop-color="#342b83"/>
+    </radialGradient>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5fe7ff"/>
+      <stop offset=".35" stop-color="#77f3c1"/>
+      <stop offset=".68" stop-color="#ffc66d"/>
+      <stop offset="1" stop-color="#ff7eac"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#b5fbff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#75dfff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="40" y="40" width="944" height="944" rx="220"/></clipPath>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="1024" height="1024" fill="url(#space)"/>
+    <circle cx="512" cy="440" r="330" fill="url(#glow)" opacity=".6"/>
+    <g fill="#d9f5ff">
+      <circle cx="224" cy="278" r="8" opacity=".8"/>
+      <circle cx="779" cy="263" r="6" opacity=".7"/>
+      <circle cx="812" cy="540" r="9" opacity=".85"/>
+      <circle cx="271" cy="606" r="6" opacity=".7"/>
+      <circle cx="702" cy="690" r="5" opacity=".65"/>
+      <circle cx="382" cy="211" r="4" opacity=".55"/>
+    </g>
+    <circle cx="512" cy="438" r="252" fill="none" stroke="#9ab5ff" stroke-opacity=".22" stroke-width="3"/>
+    <ellipse cx="512" cy="438" rx="310" ry="118" transform="rotate(-28 512 438)" fill="none" stroke="#83dcff" stroke-opacity=".38" stroke-width="5"/>
+    <ellipse cx="512" cy="438" rx="292" ry="97" transform="rotate(31 512 438)" fill="none" stroke="#c7a0ff" stroke-opacity=".24" stroke-width="4"/>
+    <circle cx="512" cy="438" r="178" fill="url(#nebula)"/>
+    <path d="M356 476c74-119 167-175 290-136-42 19-76 52-107 100-45 67-101 102-183 81z" fill="#b1f7ff" opacity=".52"/>
+    <path d="M375 510c115 24 201-11 269-104-12 95-75 171-178 190-42-13-72-41-91-86z" fill="#ff9cce" opacity=".42"/>
+    <circle cx="512" cy="438" r="31" fill="#e8ffff" filter="url(#softGlow)"/>
+    <path d="M512 368l19 51 51 19-51 19-19 51-19-51-51-19 51-19z" fill="#f4ffff"/>
+    <circle cx="512" cy="438" r="11" fill="#fff4c4"/>
+    <path d="M174 783h676" stroke="#b6c9ff" stroke-opacity=".2" stroke-width="3"/>
+    <path d="M188 778h648" stroke="url(#spectrum)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M342 748v61M512 748v61M696 748v61" stroke="#f5fbff" stroke-opacity=".75" stroke-width="5"/>
+    <circle cx="342" cy="778" r="10" fill="#f7ffff"/>
+    <circle cx="512" cy="778" r="10" fill="#f7ffff"/>
+    <circle cx="696" cy="778" r="10" fill="#f7ffff"/>
+  </g>
+</svg>

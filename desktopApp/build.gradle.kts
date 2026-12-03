@@ -23,6 +23,17 @@ kotlin {
 compose.desktop {
     application {
         mainClass = "fi.iki.ede.fitsviewer.desktop.MainKt"
+        nativeDistributions {
+            macOS {
+                iconFile.set(project.file("packaging/icon.icns"))
+            }
+            windows {
+                iconFile.set(project.file("packaging/icon.ico"))
+            }
+            linux {
+                iconFile.set(project.file("packaging/icon.png"))
+            }
+        }
         buildTypes.release.aot {
             mode = AotMode.AppCdsPrebuild
         }
