@@ -19,6 +19,9 @@ jobs:
           distribution: zulu
           java-version: '21'
           cache: gradle
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools platforms;android-37.1 build-tools;36.0.0'
       - name: Build Android and desktop
         run: ./compile_all.sh
       - name: Run tests

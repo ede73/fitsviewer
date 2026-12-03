@@ -6,12 +6,15 @@ The Android and desktop apps share the FITS parser, source-backed renderer, and 
 
 ## Build and run
 
-Requirements: JDK 17 or newer, Android SDK for Android builds, and the Android platform tools for emulator use.
+Requirements: JDK 17 or newer, Android SDK for Android builds, and the Android platform tools for emulator use. Packaging the desktop app with its prebuilt startup cache requires JDK 21 or newer.
 
 ```sh
 ./gradlew :app:assembleDebug
 ./gradlew :desktopApp:run
+./gradlew :desktopApp:createDistributable
 ```
+
+Desktop release packages use Compose Multiplatform 1.13.0 AppCDS prebuilding to improve cold startup. Packaging performs a training launch of the app and needs a graphical session; wait for its window to appear, then close it so packaging can finish. The cache increases the package size.
 
 The Android debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
 
