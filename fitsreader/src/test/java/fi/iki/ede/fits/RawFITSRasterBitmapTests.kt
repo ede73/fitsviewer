@@ -84,7 +84,7 @@ class RawFITSRasterBitmapTests {
 
     @Test
     fun loadRaster() {
-        val fitsStream = this.javaClass.classLoader?.getResourceAsStream("IMG_0010.fits")
+        val fitsStream = this.javaClass.classLoader?.getResourceAsStream("fits2.fits")
         val fits = FITSInputStream(fitsStream!!)
         print(fits.fitsHeader.toString())
         println(fits.fitsRaster.toString())
